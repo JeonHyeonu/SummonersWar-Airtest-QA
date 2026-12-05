@@ -1,0 +1,13 @@
+# Python-generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# Local IDE/OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# NOTE: tpl*.png and SummonersWarTest.log/ are intentionally NOT ignored.
